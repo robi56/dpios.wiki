@@ -7,9 +7,9 @@ Three kinds of Design Pattern exist:
   2. Structural
   3. Behavioral
 
-##  1. Creational
+##  1. Creational Patterns 
 ##     
-* Creational patterns
+
 *     Abstract Factory
 *     Builder
 *     Factory Method
@@ -17,9 +17,8 @@ Three kinds of Design Pattern exist:
 *     Prototype
 *     Singleton
 
-## 2. Structural
+## 2. Structural Patterns
    
-*    Structural patterns
 *     Adapter
 *     Bridge
 *     Composite
@@ -28,3 +27,19 @@ Three kinds of Design Pattern exist:
 *     Flyweight
 *     Private Class Data
 *     Proxy
+
+## 3. Behavioral Patterns 
+
+   *  Behavioral patterns
+*     Chain of Responsibility
+*     Command
+*     Interpreter
+*     Iterator
+*     Mediator
+*     Memento
+*     Null Object
+*     Observer
+*     State
+*     Strategy
+*     Template Method
+*     Visitor
