@@ -3,7 +3,7 @@ Welcome to the dpios wiki!
 iOS SDK has massive use of design pattern.
 
 Three kinds of Design Pattern exist:
-  1. Creation 
+  1. Creational 
   2. Structural
   3. Behavioral
 
