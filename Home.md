@@ -30,7 +30,6 @@ Three kinds of Design Pattern exist:
 
 ## 3. Behavioral Patterns 
 
-   *  Behavioral patterns
 *     Chain of Responsibility
 *     Command
 *     Interpreter
