@@ -16,3 +16,15 @@ Three kinds of Design Pattern exist:
 *     Object Pool
 *     Prototype
 *     Singleton
+
+## 2. Structural
+   
+*    Structural patterns
+*     Adapter
+*     Bridge
+*     Composite
+*     Decorator
+*     Facade
+*     Flyweight
+*     Private Class Data
+*     Proxy
